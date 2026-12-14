@@ -15,6 +15,16 @@ return {
             mode = { "n" },
         },
         {
+            "<leader>pd",
+            function()
+                require("telescope.builtin").find_files({
+                    find_command = { "fd", "--type", "d" },
+                })
+            end,
+            mode = { "n" },
+            desc = "Find directory",
+        },
+        {
             "<leader>pg",
             function()
                 require("telescope.builtin").git_file()
