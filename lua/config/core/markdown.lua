@@ -35,7 +35,8 @@ function M.setup()
     vim.opt_local.smartindent = false
     vim.opt_local.cindent = false
     vim.opt_local.indentexpr = ""
-    vim.opt_local.formatoptions = "jqlnro"
+    -- Continue list markers with <CR>, but leave normal-mode o/O as plain lines.
+    vim.opt_local.formatoptions = "jqlnr"
     vim.opt_local.comments = "b:- [ ],b:* [ ],b:+ [ ],b:*,b:-,b:+,n:>"
     vim.opt_local.commentstring = "<!-- %s -->"
     vim.opt_local.shiftwidth = 2
